@@ -1,5 +1,5 @@
 # M6502 BASIC (Microsoft, 1978) para Olimex Neo6502
-# Requiere: python3, 64tass (CPU por defecto = 6502 NMOS; no usar --mw65c02, ver LEEME)
+# Requiere: python3, 64tass (CPU por defecto = 6502 NMOS; no usar --mw65c02)
 ORIG = src/m6502.orig.asm
 .PHONY: all test clean
 all: build/m6502_neo.neo
